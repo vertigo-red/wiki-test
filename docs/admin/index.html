@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Wiki Test — Sveltia CMS</title>
+  <style>
+    #cms-loading { position: fixed; inset: 0; display: grid; place-content: center; padding: 1rem; text-align: center; font: 16px system-ui; color-scheme: light dark; background: Canvas; color: CanvasText; }
+    body:has(.app-shell) #cms-loading { display: none; }
+    #cms-loading .slow { visibility: hidden; animation: show 0s 12s forwards; }
+    @keyframes show { to { visibility: visible; } }
+  </style>
+</head>
+<body>
+  <div id="cms-loading">
+    <p>Loading Sveltia CMS…</p>
+    <p class="slow">If this persists, check the deployed CMS assets or <a href="../">return to the wiki</a>.</p>
+  </div>
+  <script type="module" src="./cms/sveltia-cms.js"></script>
+</body>
+</html>

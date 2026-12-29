@@ -1,0 +1,63 @@
+backend:
+  name: github
+  repo: vertigo-red/wiki-test
+  branch: main
+  auth_methods: [token]
+  commit_messages:
+    create: 'wiki: create {{collection}}/{{slug}}'
+    update: 'wiki: update {{collection}}/{{slug}}'
+    delete: 'wiki: delete {{collection}}/{{slug}}'
+    uploadMedia: 'wiki: upload {{path}}'
+    deleteMedia: 'wiki: delete {{path}}'
+site_url: https://vertigo-red.github.io/wiki-test/
+display_url: https://vertigo-red.github.io/wiki-test/
+publish_mode: simple
+media_folder: /docs/assets
+public_folder: /wiki-test/assets
+collections:
+  - name: home
+    label: Home page
+    files:
+      - name: index
+        label: Wiki home
+        file: docs/index.md
+        preview_path: '.'
+        fields:
+          - { label: Title, name: title, widget: string }
+          - { label: Content, name: body, widget: markdown }
+  - name: installation
+    label: Installation
+    label_singular: Article
+    folder: docs/installation
+    create: true
+    slug: '{{slug}}'
+    extension: md
+    format: yaml-frontmatter
+    preview_path: 'installation/{{slug}}/'
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Content, name: body, widget: markdown }
+  - name: administration
+    label: Administration
+    label_singular: Article
+    folder: docs/administration
+    create: true
+    slug: '{{slug}}'
+    extension: md
+    format: yaml-frontmatter
+    preview_path: 'administration/{{slug}}/'
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Content, name: body, widget: markdown }
+  - name: packaging
+    label: Packaging
+    label_singular: Article
+    folder: docs/packaging
+    create: true
+    slug: '{{slug}}'
+    extension: md
+    format: yaml-frontmatter
+    preview_path: 'packaging/{{slug}}/'
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Content, name: body, widget: markdown }

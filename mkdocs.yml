@@ -1,0 +1,54 @@
+site_name: openSUSE Wiki — Test
+site_description: Unofficial Git-based wiki proof of concept
+site_url: https://vertigo-red.github.io/wiki-test/
+repo_url: https://github.com/vertigo-red/wiki-test
+repo_name: vertigo-red/wiki-test
+edit_uri: edit/main/docs/
+theme:
+  name: material
+  language: en
+  font: false
+  icon:
+    logo: material/book-open-page-variant-outline
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.action.edit
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+extra:
+  social:
+    - icon: material/pencil-box-outline
+      link: https://vertigo-red.github.io/wiki-test/admin/
+      name: Edit articles in Sveltia CMS
+    - icon: fontawesome/brands/github
+      link: https://github.com/vertigo-red/wiki-test
+      name: Source repository
+copyright: Unofficial experimental wiki — not affiliated with the openSUSE Project
