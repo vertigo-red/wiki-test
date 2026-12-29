@@ -9,7 +9,7 @@ theme:
   language: en
   font: false
   icon:
-    logo: material/book-open-page-variant-outline
+    logo: simple/opensuse
     repo: fontawesome/brands/github
   palette:
     - scheme: default
