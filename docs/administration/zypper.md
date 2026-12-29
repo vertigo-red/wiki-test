@@ -6,6 +6,8 @@ title: Package management with Zypper
 
 Zypper is the command-line package manager used by openSUSE.
 
+![](/wiki-test/assets/20261229-155007.png)
+
 ## Common queries
 
 ```bash
