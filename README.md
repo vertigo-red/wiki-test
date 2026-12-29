@@ -1,6 +1,6 @@
 # Wiki Test
 
-An unofficial proof of concept for a Git-based openSUSE documentation wiki. This is a sandbox, not an official openSUSE service. Sample articles are original demonstration content.
+An unofficial proof of concept for a Git-based openSUSE documentation wiki. This is a sandbox, not an official openSUSE service. The site contains original demonstration articles and a Markdown import of SDB:NVIDIA_drivers, attributed in the article.
 
 - [Read the wiki](https://vertigo-red.github.io/wiki-test/)
 - [Edit with Sveltia CMS](https://vertigo-red.github.io/wiki-test/admin/)
@@ -30,4 +30,4 @@ The deployed CMS uses the GitHub backend even during local development. Upload U
 
 In Settings → Pages, select **GitHub Actions** as source (one-time setup). The included workflow builds the self-hosted CMS bundle, runs MkDocs, verifies the CMS output, and publishes the artifact after each push to `main`. Manual runs are possible from Actions.
 
-No actual openSUSE Wiki import or synchronization has been enabled. No credentials are stored in this repository.
+The NVIDIA drivers article is a manual test import from a supplied MediaWiki source. Automatic upstream synchronization has not been enabled. No credentials are stored in this repository.

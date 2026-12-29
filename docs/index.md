@@ -4,7 +4,7 @@ title: Home
 
 # openSUSE Wiki — Test
 
-A small, unofficial documentation sandbox to test editing articles in Git and through a visual CMS. All articles on this site are original examples, not copies of the official openSUSE Wiki.
+A small, unofficial documentation sandbox to test editing articles in Git and through a visual CMS. The site contains original examples and a test import of an openSUSE Wiki article.
 
 [Open the visual editor](admin/index.html){ .md-button .md-button--primary }
 [View source on GitHub](https://github.com/vertigo-red/wiki-test){ .md-button }
@@ -27,7 +27,7 @@ A small, unofficial documentation sandbox to test editing articles in Git and th
 
     Maintain an installation using Zypper and Btrfs.
 
-    [Package management](administration/zypper.md)
+    [Package management](administration/zypper.md) · [NVIDIA drivers](administration/nvidia-drivers.md)
 
 -   :material-package-variant: **RPM packaging**
 
